@@ -1,0 +1,22 @@
+{
+  "videos": [
+    {
+      "id": "1",
+      "title": "Welcome to YouClone",
+      "description": "A simple demo video entry",
+      "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "thumbnail": "",
+      "views": 123,
+      "createdAt": "2025-09-17T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Sample Clip",
+      "description": "Another demo video",
+      "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+      "thumbnail": "",
+      "views": 45,
+      "createdAt": "2025-09-16T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>YouClone — Home</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-btn" aria-label="Menu">☰</button>
+          <div class="logo">YouClone</div>
+        </div>
+        <div class="topbar-center">
+          <input id="search" placeholder="Search" aria-label="Search" />
+        </div>
+        <div class="topbar-right">
+          <button class="icon">🔔</button>
+          <button class="icon">⬆️</button>
+          <button class="avatar">U</button>
+        </div>
+      </header>
+
+      <div class="layout">
+        <nav class="sidebar">
+          <ul>
+            <li class="active">Home</li>
+            <li>Explore</li>
+            <li>Subscriptions</li>
+            <li>Library</li>
+            <hr />
+            <li>History</li>
+            <li>Watch later</li>
+          </ul>
+        </nav>
+
+        <main class="main">
+          <section id="feed" class="feed"></section>
+        </main>
+
+        <aside class="recommend">
+          <h4>Up next</h4>
+          <div id="upnext" class="upnext"></div>
+        </aside>
+      </div>
+    </div>
+
+    <template id="video-card-template">
+      <div class="video-card">
+        <div class="thumb-wrap">
+          <div class="thumb"></div>
+          <span class="duration">0:00</span>
+        </div>
+        <div class="meta">
+          <div class="avatar-sm">C</div>
+          <div class="meta-text">
+            <div class="title"></div>
+            <div class="sub">Channel • 0 views • date</div>
+          </div>
+        </div>
+      </div>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

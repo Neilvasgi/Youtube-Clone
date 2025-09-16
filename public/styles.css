@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+:root{
+	--bg:#0f0f0f;
+	--surface:#121212;
+	--muted:#9aa0a6;
+	--accent:#ff0000;
+}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:#e6e6e6;background:var(--bg)}
+.topbar{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:var(--surface);position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,255,255,0.03)}
+.topbar-left{display:flex;align-items:center;gap:12px}
+.menu-btn{background:transparent;border:0;color:inherit;font-size:20px}
+.logo{font-weight:700;font-size:18px}
+.topbar-center{flex:1;display:flex;justify-content:center}
+.topbar-center input{width:60%;max-width:640px;padding:8px 12px;border-radius:2px;border:0;background:#232323;color:#fff}
+.topbar-right{display:flex;align-items:center;gap:8px}
+.icon{background:transparent;border:0;color:inherit;font-size:18px}
+.avatar{background:#333;border-radius:50%;width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border:0}
+
+.layout{display:grid;grid-template-columns:220px 1fr 320px;gap:16px;padding:16px}
+.sidebar{padding-top:8px}
+.sidebar ul{list-style:none;padding:8px;margin:0;color:var(--muted)}
+.sidebar li{padding:10px 12px;border-radius:6px;cursor:pointer}
+.sidebar li.active{background:rgba(255,255,255,0.04);color:#fff}
+.main{min-height:calc(100vh - 64px)}
+.feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.video-card{background:transparent;cursor:pointer}
+.thumb-wrap{position:relative}
+.thumb{background:#222;height:180px;border-radius:8px}
+.duration{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,0.75);padding:2px 6px;border-radius:4px;font-size:12px}
+.meta{display:flex;gap:12px;padding-top:10px}
+.avatar-sm{width:36px;height:36px;border-radius:50%;background:#444;flex:0 0 36px}
+.meta-text .title{font-weight:600;color:#fff}
+.meta-text .sub{color:var(--muted);font-size:13px}
+.recommend{padding-top:8px;color:var(--muted)}
+.upnext .mini{display:flex;gap:8px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,0.02)}
+.upnext .mini .thumb{height:60px;width:100px;border-radius:6px}
+
+@media (max-width:1000px){
+	.layout{grid-template-columns:80px 1fr;}
+	.recommend{display:none}
+}
+
